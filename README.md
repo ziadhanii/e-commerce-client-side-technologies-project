@@ -9,8 +9,19 @@ A comprehensive e-commerce platform supporting three distinct user roles: Custom
 - [Technical Stack](#technical-stack)
 - [Project Structure](#project-structure)
 - [User Roles and Permissions](#user-roles-and-permissions)
+- [Screenshots](#screenshots)
 
 ---
+
+## Screenshots
+
+The storefront, annotated. The images live in `docs/screenshots`.
+
+| | |
+|:--:|:--:|
+| <img src="docs/screenshots/home-hero.png" alt="The home hero: the new arrivals collection, with the shop button that opens the product list." width="420"> | <img src="docs/screenshots/products-list.png" alt="Filters on the left, and the product grid with new, discount and out-of-stock badges on the right." width="420"> |
+| <img src="docs/screenshots/product-details.png" alt="A product page: the name, rating and price, with the old price struck through." width="420"> | <img src="docs/screenshots/shopping-cart.png" alt="The cart with one item: quantity controls, a line total, and the order summary with the grand total." width="420"> |
+| <img src="docs/screenshots/login-page.png" alt="Sign in with an email or username and a password." width="420"> | <img src="docs/screenshots/admin-dashboard.png" alt="The admin dashboard: counters for orders, revenue, users and products, plus charts for sales, order status and top sellers." width="420"> |
 
 ## Project Overview
 
